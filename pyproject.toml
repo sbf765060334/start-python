@@ -1,0 +1,26 @@
+[project]
+name = "start-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "requests>=2.32.5",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.6",
+]
+
+[tool.ruff]
+line-length = 88  # 每行最大长度，Black 默认也是 88
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle 错误
+    "F",   # pyflakes（未使用变量、未定义名称等）
+    "I",   # isort（import 排序）
+]
+ignore = []
+[tool.ruff.format]
+quote-style = "double"  # 使用双引号
